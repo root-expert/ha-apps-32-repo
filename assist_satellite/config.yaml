@@ -37,7 +37,7 @@ options:
   processing_sound: "/usr/src/sounds/processing.wav"
   timer_sound: "/usr/src/sounds/timer_finished.flac"
   timer_max_ring_seconds: 900.0
-  mic_volume: 1.0
+  mic_volume: 1
   mic_noise_suppression: 0
   mic_auto_gain: 0
   enable_zeroconf: true
@@ -77,7 +77,7 @@ schema:
   processing_sound: str
   timer_sound: str
   timer_max_ring_seconds: float
-  mic_volume: float
+  mic_volume: int
   mic_noise_suppression: "int(0,4)"
   mic_auto_gain: "int(0,31)"
   enable_zeroconf: bool
